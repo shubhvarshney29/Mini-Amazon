@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Amazon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#/home" class="logo">mini<span>Amazon</span></a>
+
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search products..." />
+        <button id="searchBtn" aria-label="Search">🔍</button>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="wishlistToggle">
+          ♡ Wishlist <span class="badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn" id="cartToggle">
+          🛒 Cart <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===== Nav Bar ===== -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a href="#/home" data-nav>Home</a>
+        <a href="#/shop" data-nav>Shop All</a>
+        <a href="#/category/Electronics" data-nav>Electronics</a>
+        <a href="#/category/Fashion" data-nav>Fashion</a>
+        <a href="#/category/Home" data-nav>Home</a>
+        <a href="#/category/Sports" data-nav>Sports</a>
+        <a href="#/category/Books" data-nav>Books</a>
+        <a href="#/deals" data-nav class="nav-deal">🔥 Deals</a>
+        <a href="#/about" data-nav>About</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== ROUTED VIEW ===== -->
+  <main id="app"></main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-cols">
+      <div>
+        <h4>Get to Know Us</h4>
+        <a href="#/about">About miniAmazon</a>
+        <a href="#/about">Careers</a>
+        <a href="#/about">Press</a>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#/shop">All Products</a>
+        <a href="#/deals">Today's Deals</a>
+        <a href="#/category/Electronics">Electronics</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#/about">Shipping</a>
+        <a href="#/about">Returns</a>
+        <a href="#/about">Contact</a>
+      </div>
+      <div>
+        <h4>miniAmazon</h4>
+        <p class="foot-note">A vanilla-JS demo store. No real purchases are processed.</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 miniAmazon — Demo project.</p>
+  </footer>
+
+  <!-- ===== Cart Drawer ===== -->
+  <div class="drawer-overlay" id="overlay"></div>
+
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <h2>🛒 Your Cart</h2>
+      <button class="close-btn" data-close>✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Total:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn-primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ===== Wishlist Drawer ===== -->
+  <aside class="drawer" id="wishlistDrawer">
+    <div class="drawer-head">
+      <h2>♡ Wishlist</h2>
+      <button class="close-btn" data-close>✕</button>
+    </div>
+    <div class="drawer-body" id="wishlistItems"></div>
+  </aside>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
